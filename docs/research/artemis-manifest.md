@@ -1,6 +1,6 @@
 # NASA lunar mission manifest, now through 2030
 
-_Generated from `artemis-manifest.yaml` (v6, as of 2026-11-14). Do not edit by hand: run `python3 tools/render_manifest.py`._
+_Generated from `artemis-manifest.yaml` (v7, as of 2026-11-15). Do not edit by hand: run `python3 tools/render_manifest.py`._
 
 **Career goal:** Permanent crewed lunar base at the lunar south pole, mirroring NASA's three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032, Phase 3 2032+).
 
@@ -99,8 +99,8 @@ _Generated from `artemis-manifest.yaml` (v6, as of 2026-11-14). Do not edit by h
 - **Toward the base:** Prerequisite for every Starship lunar landing; same skill a base needs for surface/orbital refuelling.
 - **Contract hooks:**
   - Rendezvous + transfer N tonnes of LOX/methane between two vessels in LEO; boil-off matters in RP-1.
-- **Notes:** NASA's Oct 2026 lander page instead says propellant aggregation is shown during the uncrewed demo; sources differ on whether this is a separate flight.
-- **Sources:** [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/), [SatNews](https://satnews.com/2026/11/03/nasa-graphic-outlines-artemis-iv-starship-refueling-architecture-as-launch-estimates-vary/)
+- **Notes:** NASA's Oct 2026 lander page instead says propellant aggregation is shown during the uncrewed demo; sources differ on whether this is a separate flight. Precursor progress — Starship Flight 15 (2026-11-14) returned from orbit and its ship (upper stage) was caught by the tower for the first time; the booster aborted its catch and was lost. No ship-to-ship transfer has flown yet; ship reuse is expected early 2027.
+- **Sources:** [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/), [SatNews](https://satnews.com/2026/11/03/nasa-graphic-outlines-artemis-iv-starship-refueling-architecture-as-launch-estimates-vary/), [Space.com](https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt)
 
 ### New Glenn return to flight  
 `NEW-GLENN-RTF` · robotic · delayed · 🟡 likely
@@ -644,6 +644,7 @@ NASA buys delivery as a service: a commercial provider carries NASA payloads to 
 
 ## Sources
 
+- `space-2026-11-14-flight15`: [SpaceX Starship Flight 15 live updates: Starship lands from orbit for 1st time](https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt) (Space.com, 2026-11-14)
 - `sfn-2026-06-04`: [NASA head urges new launcher for Blue Origin's moon landers to meet Artemis mission deadlines](https://spaceflightnow.com/2026/06/04/nasa-head-urges-new-launcher-for-blue-origins-moon-landers-to-meet-artemis-mission-deadlines/) (Spaceflight Now, 2026-06-04)
 - `nasa-2026-07-24-stennis`: [NASA to Support Blue Origin New Glenn Rocket Testing, Advance Artemis](https://www.nasa.gov/news-release/nasa-to-support-blue-origin-new-glenn-rocket-testing-advance-artemis/) (NASA, 2026-07-24)
 - `spo-2026-11-09`: [NASA Shares Moon Base Progress, Contract Awards](https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/) (SpacePolicyOnline, 2026-11-09)

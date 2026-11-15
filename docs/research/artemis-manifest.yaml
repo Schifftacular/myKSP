@@ -17,8 +17,8 @@
 #   * Bump `manifest_version` and add a line to changelog.md on every edit.
 #   * Run: python3 tools/validate_manifest.py
 #
-manifest_version: 6
-as_of: "2026-11-14"
+manifest_version: 7
+as_of: "2026-11-15"
 career_goal: >-
   Permanent crewed lunar base at the lunar south pole, mirroring NASA's
   three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032,
@@ -191,8 +191,8 @@ missions:
     base_contribution: Prerequisite for every Starship lunar landing; same skill a base needs for surface/orbital refuelling.
     game_hooks:
       - Rendezvous + transfer N tonnes of LOX/methane between two vessels in LEO; boil-off matters in RP-1.
-    sources: [spo-2026-10-23, satnews-2026-11-03]
-    notes: NASA's Oct 2026 lander page instead says propellant aggregation is shown during the uncrewed demo; sources differ on whether this is a separate flight.
+    sources: [spo-2026-10-23, satnews-2026-11-03, space-2026-11-14-flight15]
+    notes: NASA's Oct 2026 lander page instead says propellant aggregation is shown during the uncrewed demo; sources differ on whether this is a separate flight. Precursor progress — Starship Flight 15 (2026-11-14) returned from orbit and its ship (upper stage) was caught by the tower for the first time; the booster aborted its catch and was lost. No ship-to-ship transfer has flown yet; ship reuse is expected early 2027.
 
   - id: ARTEMIS-III
     name: Artemis III
@@ -897,6 +897,7 @@ clps_template:
 # Sources (accessed 2026-11-06 unless noted)
 # ---------------------------------------------------------------------------
 sources:
+  space-2026-11-14-flight15: {title: "SpaceX Starship Flight 15 live updates: Starship lands from orbit for 1st time", url: "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt", publisher: Space.com, date: 2026-11-14}
   sfn-2026-06-04: {title: "NASA head urges new launcher for Blue Origin's moon landers to meet Artemis mission deadlines", url: "https://spaceflightnow.com/2026/06/04/nasa-head-urges-new-launcher-for-blue-origins-moon-landers-to-meet-artemis-mission-deadlines/", publisher: Spaceflight Now, date: 2026-06-04}
   nasa-2026-07-24-stennis: {title: "NASA to Support Blue Origin New Glenn Rocket Testing, Advance Artemis", url: "https://www.nasa.gov/news-release/nasa-to-support-blue-origin-new-glenn-rocket-testing-advance-artemis/", publisher: NASA, date: 2026-07-24}
   spo-2026-11-09: {title: "NASA Shares Moon Base Progress, Contract Awards", url: "https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/", publisher: SpacePolicyOnline, date: 2026-11-09}
