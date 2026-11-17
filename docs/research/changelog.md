@@ -1,5 +1,10 @@
 # Manifest changelog
 
+## v8 — 2026-11-17 (daily check)
+
+No new NASA announcements. Backfilled:
+- New world-state key `prism_2026_payloads`: three CLPS science payloads NASA picked on 2026-09-30 (LEMS-SP, GIMLI at the Marius Hills pit, DISCO). No provider or date yet.
+
 ## v7 — 2026-11-15 (daily check)
 
 - `STARSHIP-PROP-TRANSFER-DEMO`: notes record Starship Flight 15 (2026-11-14). It was the first ship catch after an orbital flight, and the booster was lost. Window unchanged (early 2027).
