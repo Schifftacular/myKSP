@@ -1,5 +1,19 @@
 # Manifest changelog
 
+## v8 — 2026-11-17 (daily check)
+
+No new NASA announcements. Backfilled:
+- New world-state key `prism_2026_payloads`: three CLPS science payloads NASA picked on 2026-09-30 (LEMS-SP, GIMLI at the Marius Hills pit, DISCO). No provider or date yet.
+
+## v7 — 2026-11-15 (daily check)
+
+- `STARSHIP-PROP-TRANSFER-DEMO`: notes record Starship Flight 15 (2026-11-14). It was the first ship catch after an orbital flight, and the booster was lost. Window unchanged (early 2027).
+
+## v6 — 2026-11-14 (daily check)
+
+No new NASA announcements since v5. Backfilled context:
+- `NEW-GLENN-RTF`: notes that NASA wants Blue Moon MK1 (and maybe MK2) moved off New Glenn, though no replacement rocket is named, and that NASA supports second-stage hot fires at Stennis B-2. Dates unchanged.
+
 ## v5 — 2026-11-10 (daily check)
 
 Source: SpacePolicyOnline 2026-11-09 report on NASA's Nov 7 briefing.
