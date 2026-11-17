@@ -7,7 +7,7 @@
 # pre-2026 missions kept because RP2000 careers start on 2000-01-01.
 
 manifest: docs/research/artemis-manifest.yaml
-manifest_version_reviewed: 5   # as_of 2026-11-10 (Moon Base II slips to NET Jan 2027; CLPS 2027 count)
+manifest_version_reviewed: 8   # as_of 2026-11-17 (PRISM payload key; no id or window changes since v5)
 
 missions:
   ARTEMIS-II: [MKSP_Artemis2]
@@ -48,6 +48,7 @@ program_context:
   clps_cadence: [MKSP_CLPS_Delivery, MKSP_Ops_Resupply]
   moon_base_transport: [MKSP_CLPS_MoonFall, MKSP_Precursor_CAPSTONE02, MKSP_Ops_Resupply]   # VADR task orders
   minicast_power: [MKSP_Base_FissionPower]
+  prism_2026_payloads: [MKSP_CLPS_Delivery]   # LEMS-SP, GIMLI, DISCO: no provider or date yet; CLPS delivery contract covers payload landings
   gateway_paused: []        # no Gateway contracts by design
 
 # Manifest ids that deliberately have no contract.

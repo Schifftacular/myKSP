@@ -1,7 +1,7 @@
 {
   "generated_by": "contracts/tools/build_contract_meta.py",
-  "manifest_version": 5,
-  "manifest_as_of": "2026-11-10",
+  "manifest_version": 8,
+  "manifest_as_of": "2026-11-17",
   "phases": [
     {
       "id": "heritage",
@@ -410,6 +410,10 @@
         {
           "id": "clps_cadence",
           "name": "clps_cadence"
+        },
+        {
+          "id": "prism_2026_payloads",
+          "name": "prism_2026_payloads"
         }
       ],
       "phase": "moon_base_phase_1",
