@@ -7,7 +7,7 @@
 # pre-2026 missions kept because RP2000 careers start on 2000-01-01.
 
 manifest: docs/research/artemis-manifest.yaml
-manifest_version_reviewed: 8   # as_of 2026-11-17 (PRISM payload key; no id or window changes since v5)
+manifest_version_reviewed: 9   # as_of 2026-11-28 (LR-1: 20 kWe, 14.75 d darkness)
 
 missions:
   ARTEMIS-II: [MKSP_Artemis2]

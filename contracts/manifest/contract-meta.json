@@ -1,7 +1,7 @@
 {
   "generated_by": "contracts/tools/build_contract_meta.py",
-  "manifest_version": 8,
-  "manifest_as_of": "2026-11-17",
+  "manifest_version": 9,
+  "manifest_as_of": "2026-11-28",
   "phases": [
     {
       "id": "heritage",
@@ -584,7 +584,7 @@
       "missions": [
         {
           "id": "FISSION-SURFACE-POWER",
-          "name": "Lunar Fission Surface Power reactor"
+          "name": "Lunar Reactor-1 (LR-1) fission surface power"
         },
         {
           "id": "minicast_power",
