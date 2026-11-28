@@ -1,5 +1,12 @@
 # Manifest changelog
 
+## v9 — 2026-11-28 (daily check)
+
+Source: NASA release "NASA Seeks Partners to Design First Nuclear Reactor for the Moon" (2026-11-23), ANS Nuclear Newswire.
+
+- `FISSION-SURFACE-POWER`: now Lunar Reactor-1 (LR-1). The final RFP is out: 20 kWe (was ~40 kWe), closed Brayton, HALEU, launch-ready by 2030, at least 5 years on the surface. Proposals are due 2026-12-21. Window and confidence are unchanged; there is no award yet.
+- `fission_power_2030`: rewritten to match.
+
 ## v8 — 2026-11-17 (daily check)
 
 No new NASA announcements. Backfilled:

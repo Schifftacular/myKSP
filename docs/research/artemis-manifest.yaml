@@ -17,8 +17,8 @@
 #   * Bump `manifest_version` and add a line to changelog.md on every edit.
 #   * Run: python3 tools/validate_manifest.py
 #
-manifest_version: 8
-as_of: "2026-11-17"
+manifest_version: 9
+as_of: "2026-11-28"
 career_goal: >-
   Permanent crewed lunar base at the lunar south pole, mirroring NASA's
   three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032,
@@ -134,11 +134,14 @@ program_context:
     sources: [spo-2026-10-23]
   - key: fission_power_2030
     fact: >-
-      NASA and DOE goal (MOU, Jan 2026): a lunar surface fission reactor by 2030,
-      about 40 kWe class, 10+ year life. NASA paused the draft solicitation to reassess
-      its approach (2026-03-26); no flight award as of 2026-11-07. Treat 2030 as a stretch.
+      NASA and DOE goal (MOU, Jan 2026): a lunar surface fission reactor by 2030.
+      After pausing the 40 kWe draft (2026-03-26), NASA issued the final RFP for
+      Lunar Reactor-1 (LR-1) on 2026-11-23: 20 kWe, closed Brayton conversion,
+      HALEU fuel, survives at least 14.75 days of south-pole darkness, launch-ready
+      by 2030, at least 5 years of surface operation. Proposals due 2026-12-21.
+      Managed by NASA's Space Reactors Division (also SR-1 Freedom).
     confidence: speculative
-    sources: [doe-2026-01, lockheed-fsp-2026, nasa-glenn-fsp]
+    sources: [doe-2026-01, lockheed-fsp-2026, nasa-glenn-fsp, nasa-2026-11-23-lr1, ans-2026-11-lr1]
   - key: china_competition
     fact: >-
       China targets a crewed landing by 2030. Chang'e-7 (south pole orbiter, lander,
@@ -729,23 +732,24 @@ missions:
 
   # ---------------- Phase 2 and power ----------------
   - id: FISSION-SURFACE-POWER
-    name: Lunar Fission Surface Power reactor
+    name: Lunar Reactor-1 (LR-1) fission surface power
     category: robotic
     phase: moon_base_phase_2
     agency: NASA + DOE
     provider: "TBD (prior design studies: Lockheed Martin, Westinghouse, IX (Intuitive Machines/X-energy))"
     status: planned
     confidence: speculative
-    target: "By 2030 (NASA/DOE goal); procurement being reassessed"
+    target: "Launch-ready by 2030 (LR-1 RFP, 2026-11-23); proposals due 2026-12-21"
     window: {start: 2030-Q1, end: 2032-Q4}
     destination: Lunar south pole base site
     objectives:
-      - ~40 kWe reactor operating continuously for 10+ years
+      - 20 kWe reactor (closed Brayton, HALEU) operating at least 5 years on the surface
+      - Keep delivering minimum power after a single internal failure and through at least 14.75 days of darkness
     base_contribution: The single most important enabler of permanent occupancy (lunar night and shadowed regions).
     game_hooks:
       - Deliver a heavy reactor, place it a safe distance from the habitat site, run cable, activate.
-    sources: [doe-2026-01, lockheed-fsp-2026, sciam-2026-03-24, nasa-glenn-fsp, spo-fy2026-approps]
-    notes: On 2026-03-26 NASA said it would reassess the development approach and set the draft Space Act Agreement solicitation inactive. A NASA-DOE space nuclear MOU took effect 2026-11-01. FY2026 appropriations include $250M. No flight award, so 2030 is now a stretch; downgraded to speculative in v2.
+    sources: [doe-2026-01, lockheed-fsp-2026, sciam-2026-03-24, nasa-glenn-fsp, spo-fy2026-approps, nasa-2026-11-23-lr1, ans-2026-11-lr1]
+    notes: "On 2026-03-26 NASA set the 40 kWe draft solicitation inactive. After a new draft (Aug 2026) and an industry day (Sep 2026), NASA issued the final LR-1 RFP on 2026-11-23: 20 kWe, 18-month preliminary design and hardware demo phase including a nonnuclear Engineering Test Unit, regulated under DOE-STD-1271. The ANS write-up says a 10+ year life; NASA's release says at least 5 years. A NASA-DOE space nuclear MOU took effect 2026-11-01; FY2026 appropriations include $250M. Still no flight award, so confidence stays speculative until partners are picked."
 
   - id: MOON-BASE-PHASE-2-HABITAT
     name: First surface habitat (Phase 2 "Build and Expand")
@@ -949,6 +953,8 @@ sources:
   nasa-2026-06-30-clps: {title: "NASA Awards More Moon Base Science, Previews New Opportunities", url: "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/", publisher: NASA, date: 2026-06-30}
   nasa-2026-07-24-capstone2: {title: "NASA Announces New Spacecraft Technology Demonstration Mission at Moon", url: "https://www.nasa.gov/directorates/rtmd/nasa-announces-new-spacecraft-technology-demonstration-mission-at-moon/", publisher: NASA, date: 2026-07-24}
   advancedspace-2026-08: {title: "Advanced Space Completes Critical Design Review Milestone for CAPSTONE 02", url: "https://advancedspace.com/advanced-space-completes-critical-design-review-milestone-for-capstone-02/", publisher: Advanced Space, date: 2026-08}
+  nasa-2026-11-23-lr1: {title: "NASA Seeks Partners to Design First Nuclear Reactor for the Moon", url: "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/", publisher: NASA, date: 2026-11-23}
+  ans-2026-11-lr1: {title: "NASA solicits lunar reactor proposals", url: "https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/", publisher: American Nuclear Society, date: 2026-11}
   nasa-glenn-fsp: {title: "Fission Surface Power", url: "https://www.nasa.gov/glenn/fsps", publisher: NASA, date: 2026}
   spo-fy2026-approps: {title: "Great News for NASA in the House-Senate FY2026 Appropriations Report", url: "https://spacepolicyonline.com/news/great-news-for-nasa-in-the-house-senate-fy2026-appropriations-report/", publisher: SpacePolicyOnline, date: 2026}
   register-2026-03-09-centaur: {title: "NASA picks Centaur V for SLS", url: "https://www.theregister.com/2026/03/09/nasa_centaur_v_sls/", publisher: The Register, date: 2026-03-09}

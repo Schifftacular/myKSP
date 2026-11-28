@@ -1,6 +1,6 @@
 # NASA lunar mission manifest, now through 2030
 
-_Generated from `artemis-manifest.yaml` (v8, as of 2026-11-17). Do not edit by hand: run `python3 tools/render_manifest.py`._
+_Generated from `artemis-manifest.yaml` (v9, as of 2026-11-28). Do not edit by hand: run `python3 tools/render_manifest.py`._
 
 **Career goal:** Permanent crewed lunar base at the lunar south pole, mirroring NASA's three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032, Phase 3 2032+).
 
@@ -42,7 +42,7 @@ _Generated from `artemis-manifest.yaml` (v8, as of 2026-11-17). Do not edit by h
 | 2029-Q3 → 2031-Q4 | **JAXA/Toyota pressurised rover ("Lunar Cruiser")** (`JAXA-PRESSURIZED-ROVER`) | robotic | planned | 🔮 speculative |
 | 2029-Q3 → 2032-Q4 | **First surface habitat (Phase 2 "Build and Expand")** (`MOON-BASE-PHASE-2-HABITAT`) | robotic | proposed | 🔮 speculative |
 | 2030-Q1 → 2030-Q4 | **Artemis VIII (projected)** (`ARTEMIS-VIII`) | crewed | proposed | 🔮 speculative |
-| 2030-Q1 → 2032-Q4 | **Lunar Fission Surface Power reactor** (`FISSION-SURFACE-POWER`) | robotic | planned | 🔮 speculative |
+| 2030-Q1 → 2032-Q4 | **Lunar Reactor-1 (LR-1) fission surface power** (`FISSION-SURFACE-POWER`) | robotic | planned | 🔮 speculative |
 
 ## World state (program-level facts)
 
@@ -57,7 +57,7 @@ _Generated from `artemis-manifest.yaml` (v8, as of 2026-11-17). Do not edit by h
 - **two_lander_strategy** (✅ confirmed): Both SpaceX Starship HLS and Blue Origin Blue Moon MK2 are in the plan; neither is assigned to a specific landing as of 2026-10-23. Starship reaches the Moon by refuelling in LEO (tanker count estimates range 6–8 to 22) and then carries itself to low lunar orbit to meet Orion. Blue Moon MK2 uses three Blue Moon MK1 derived transfer stages to reach an elliptical polar lunar orbit. Each provider must fly one uncrewed landing before a crewed one. _Sources: [NASA](https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/), [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/), [SatNews](https://satnews.com/2026/11/03/nasa-graphic-outlines-artemis-iv-starship-refueling-architecture-as-launch-estimates-vary/)_
 - **surface_ops_first_landings** (✅ confirmed): Two crew descend, two stay in Orion. First landings target two moonwalks totalling about two hours, in a simplified Axiom "sortie" suit. _Sources: [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/), [NASA](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/)_
 - **south_pole_site_open** (🟡 likely): South pole remains the target. NASA says robotic data is still needed before choosing a crew landing site. A NASEM report (Oct 2026) proposed four non-polar sites; Isaacman called an Apollo-site return "very cool at some point." _Sources: [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/)_
-- **fission_power_2030** (🔮 speculative): NASA and DOE goal (MOU, Jan 2026): a lunar surface fission reactor by 2030, about 40 kWe class, 10+ year life. NASA paused the draft solicitation to reassess its approach (2026-03-26); no flight award as of 2026-11-07. Treat 2030 as a stretch. _Sources: [DOE](https://www.energy.gov/articles/us-department-energy-and-nasa-develop-lunar-surface-reactor-2030), [Lockheed Martin](https://www.lockheedmartin.com/en-us/news/features/2026/fission-surface-power-endless-power-in-the-lunar-night.html), [NASA](https://www.nasa.gov/glenn/fsps)_
+- **fission_power_2030** (🔮 speculative): NASA and DOE goal (MOU, Jan 2026): a lunar surface fission reactor by 2030. After pausing the 40 kWe draft (2026-03-26), NASA issued the final RFP for Lunar Reactor-1 (LR-1) on 2026-11-23: 20 kWe, closed Brayton conversion, HALEU fuel, survives at least 14.75 days of south-pole darkness, launch-ready by 2030, at least 5 years of surface operation. Proposals due 2026-12-21. Managed by NASA's Space Reactors Division (also SR-1 Freedom). _Sources: [DOE](https://www.energy.gov/articles/us-department-energy-and-nasa-develop-lunar-surface-reactor-2030), [Lockheed Martin](https://www.lockheedmartin.com/en-us/news/features/2026/fission-surface-power-endless-power-in-the-lunar-night.html), [NASA](https://www.nasa.gov/glenn/fsps), [NASA](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/), [American Nuclear Society](https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/)_
 - **china_competition** (🟡 likely): China targets a crewed landing by 2030. Chang'e-7 (south pole orbiter, lander, rover, hopper) was stood down a day before launch in Aug 2026; next window possibly early 2027. Useful as world "pressure" events, not NASA contracts. _Sources: [Associated Press](https://www.local10.com/tech/2026/08/23/china-abruptly-postpones-ambitious-change-7-lunar-mission-launch/), [Scientific American](https://www.scientificamerican.com/article/nasa-unveils-new-ambitious-moon-base-plans/)_
 
 ## Precursors (2026–2027)
@@ -599,19 +599,20 @@ _Generated from `artemis-manifest.yaml` (v8, as of 2026-11-17). Do not edit by h
 - **Notes:** Projection only.
 - **Sources:** [DOE](https://www.energy.gov/articles/us-department-energy-and-nasa-develop-lunar-surface-reactor-2030), [NASA](https://www.nasa.gov/moonbase-phases/)
 
-### Lunar Fission Surface Power reactor  
+### Lunar Reactor-1 (LR-1) fission surface power  
 `FISSION-SURFACE-POWER` · robotic · planned · 🔮 speculative
 
-- **Target:** By 2030 (NASA/DOE goal); procurement being reassessed
+- **Target:** Launch-ready by 2030 (LR-1 RFP, 2026-11-23); proposals due 2026-12-21
 - **Provider:** TBD (prior design studies: Lockheed Martin, Westinghouse, IX (Intuitive Machines/X-energy))
 - **Destination:** Lunar south pole base site
 - **Objectives:**
-  - ~40 kWe reactor operating continuously for 10+ years
+  - 20 kWe reactor (closed Brayton, HALEU) operating at least 5 years on the surface
+  - Keep delivering minimum power after a single internal failure and through at least 14.75 days of darkness
 - **Toward the base:** The single most important enabler of permanent occupancy (lunar night and shadowed regions).
 - **Contract hooks:**
   - Deliver a heavy reactor, place it a safe distance from the habitat site, run cable, activate.
-- **Notes:** On 2026-03-26 NASA said it would reassess the development approach and set the draft Space Act Agreement solicitation inactive. A NASA-DOE space nuclear MOU took effect 2026-11-01. FY2026 appropriations include $250M. No flight award, so 2030 is now a stretch; downgraded to speculative in v2.
-- **Sources:** [DOE](https://www.energy.gov/articles/us-department-energy-and-nasa-develop-lunar-surface-reactor-2030), [Lockheed Martin](https://www.lockheedmartin.com/en-us/news/features/2026/fission-surface-power-endless-power-in-the-lunar-night.html), [Scientific American](https://www.scientificamerican.com/article/nasa-unveils-new-ambitious-moon-base-plans/), [NASA](https://www.nasa.gov/glenn/fsps), [SpacePolicyOnline](https://spacepolicyonline.com/news/great-news-for-nasa-in-the-house-senate-fy2026-appropriations-report/)
+- **Notes:** On 2026-03-26 NASA set the 40 kWe draft solicitation inactive. After a new draft (Aug 2026) and an industry day (Sep 2026), NASA issued the final LR-1 RFP on 2026-11-23: 20 kWe, 18-month preliminary design and hardware demo phase including a nonnuclear Engineering Test Unit, regulated under DOE-STD-1271. The ANS write-up says a 10+ year life; NASA's release says at least 5 years. A NASA-DOE space nuclear MOU took effect 2026-11-01; FY2026 appropriations include $250M. Still no flight award, so confidence stays speculative until partners are picked.
+- **Sources:** [DOE](https://www.energy.gov/articles/us-department-energy-and-nasa-develop-lunar-surface-reactor-2030), [Lockheed Martin](https://www.lockheedmartin.com/en-us/news/features/2026/fission-surface-power-endless-power-in-the-lunar-night.html), [Scientific American](https://www.scientificamerican.com/article/nasa-unveils-new-ambitious-moon-base-plans/), [NASA](https://www.nasa.gov/glenn/fsps), [SpacePolicyOnline](https://spacepolicyonline.com/news/great-news-for-nasa-in-the-house-senate-fy2026-appropriations-report/), [NASA](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/), [American Nuclear Society](https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/)
 
 ## Landing sites
 
@@ -687,6 +688,8 @@ NASA buys delivery as a service: a commercial provider carries NASA payloads to 
 - `nasa-2026-06-30-clps`: [NASA Awards More Moon Base Science, Previews New Opportunities](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) (NASA, 2026-06-30)
 - `nasa-2026-07-24-capstone2`: [NASA Announces New Spacecraft Technology Demonstration Mission at Moon](https://www.nasa.gov/directorates/rtmd/nasa-announces-new-spacecraft-technology-demonstration-mission-at-moon/) (NASA, 2026-07-24)
 - `advancedspace-2026-08`: [Advanced Space Completes Critical Design Review Milestone for CAPSTONE 02](https://advancedspace.com/advanced-space-completes-critical-design-review-milestone-for-capstone-02/) (Advanced Space, 2026-08)
+- `nasa-2026-11-23-lr1`: [NASA Seeks Partners to Design First Nuclear Reactor for the Moon](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) (NASA, 2026-11-23)
+- `ans-2026-11-lr1`: [NASA solicits lunar reactor proposals](https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/) (American Nuclear Society, 2026-11)
 - `nasa-glenn-fsp`: [Fission Surface Power](https://www.nasa.gov/glenn/fsps) (NASA, 2026)
 - `spo-fy2026-approps`: [Great News for NASA in the House-Senate FY2026 Appropriations Report](https://spacepolicyonline.com/news/great-news-for-nasa-in-the-house-senate-fy2026-appropriations-report/) (SpacePolicyOnline, 2026)
 - `register-2026-03-09-centaur`: [NASA picks Centaur V for SLS](https://www.theregister.com/2026/03/09/nasa_centaur_v_sls/) (The Register, 2026-03-09)
