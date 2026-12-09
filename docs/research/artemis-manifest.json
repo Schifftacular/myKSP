@@ -1,6 +1,6 @@
 {
-  "manifest_version": 9,
-  "as_of": "2026-11-28",
+  "manifest_version": 10,
+  "as_of": "2026-12-09",
   "career_goal": "Permanent crewed lunar base at the lunar south pole, mirroring NASA's three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032, Phase 3 2032+).",
   "program_context": [
     {
@@ -1110,31 +1110,35 @@
     },
     {
       "id": "MOON-BASE-PHASE-2-HABITAT",
-      "name": "First surface habitat (Phase 2 \"Build and Expand\")",
+      "name": "Multi-Purpose Habitation module (MPH), first surface habitat",
       "category": "robotic",
       "phase": "moon_base_phase_2",
-      "agency": "NASA + partners",
-      "provider": "TBD",
-      "status": "proposed",
-      "confidence": "speculative",
-      "target": "Phase 2 (2029–2032)",
+      "agency": "NASA + ASI (Italian Space Agency)",
+      "provider": "ASI designs and develops; NASA integrates, launches and delivers to the surface",
+      "status": "planned",
+      "confidence": "likely",
+      "target": "No date given (NASA-ASI agreement signed 2026-12-08); Phase 2 (2029–2032) assumed",
       "window": {
         "start": "2029-Q3",
         "end": "2032-Q4"
       },
       "destination": "Lunar south pole base site",
       "objectives": [
-        "Habitat and infrastructure supporting regular astronaut operations"
+        "Pressurized South Pole habitat for US and international crews, stays up to 30 days",
+        "ECLSS, galley and food storage, sleeping quarters, hygiene, communications, science",
+        "Lets crews travel farther within the South Pole region"
       ],
-      "base_contribution": "The base itself.",
+      "base_contribution": "The base itself; first habitat hardware with a named builder.",
       "game_hooks": [
-        "Cargo landing of a habitat module; later crewed contract to occupy it for N days."
+        "Cargo landing of the MPH module at the base site; later crewed contract to live in it for up to 30 days.",
+        "Two Italian (ASI) astronaut seats on future surface missions, as NASA's return for the module."
       ],
       "sources": [
         "nasa-moonbase-phases",
-        "sfn-2026-03-25"
+        "sfn-2026-03-25",
+        "nasa-2026-12-08-asi-mph"
       ],
-      "notes": "NASA has published phase goals, not hardware. Re-check for I-Hab repurposing and partner (ESA/JAXA/CSA) contributions."
+      "notes": "NASA-ASI agreement signed 2026-12-08 at the Italian embassy in Washington (Isaacman and ASI Special Commissioner Cospito); NASA calls it the first major Moon Base partnership. NASA intends to give ASI two astronaut flight opportunities. The release gives no launch date, phase, crew size, mass, power or design life, so the window stays the Phase 2 assumption. Whether ESA's I-Hab work feeds this module is not stated."
     },
     {
       "id": "JAXA-PRESSURIZED-ROVER",
@@ -1740,6 +1744,12 @@
       "url": "https://advancedspace.com/advanced-space-completes-critical-design-review-milestone-for-capstone-02/",
       "publisher": "Advanced Space",
       "date": "2026-08"
+    },
+    "nasa-2026-12-08-asi-mph": {
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "publisher": "NASA",
+      "date": "2026-12-08"
     },
     "nasa-2026-11-23-lr1": {
       "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",

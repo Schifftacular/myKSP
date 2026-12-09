@@ -1,6 +1,6 @@
 # NASA lunar mission manifest, now through 2030
 
-_Generated from `artemis-manifest.yaml` (v9, as of 2026-11-28). Do not edit by hand: run `python3 tools/render_manifest.py`._
+_Generated from `artemis-manifest.yaml` (v10, as of 2026-12-09). Do not edit by hand: run `python3 tools/render_manifest.py`._
 
 **Career goal:** Permanent crewed lunar base at the lunar south pole, mirroring NASA's three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032, Phase 3 2032+).
 
@@ -40,7 +40,7 @@ _Generated from `artemis-manifest.yaml` (v9, as of 2026-11-28). Do not edit by h
 | 2029-Q1 → 2032-Q4 | **Canadarm3 repurposed for surface robotics** (`CANADARM3-SURFACE`) | robotic | proposed | 🔮 speculative |
 | 2029-Q3 → 2030-Q4 | **Artemis VII (projected)** (`ARTEMIS-VII`) | crewed | proposed | 🔮 speculative |
 | 2029-Q3 → 2031-Q4 | **JAXA/Toyota pressurised rover ("Lunar Cruiser")** (`JAXA-PRESSURIZED-ROVER`) | robotic | planned | 🔮 speculative |
-| 2029-Q3 → 2032-Q4 | **First surface habitat (Phase 2 "Build and Expand")** (`MOON-BASE-PHASE-2-HABITAT`) | robotic | proposed | 🔮 speculative |
+| 2029-Q3 → 2032-Q4 | **Multi-Purpose Habitation module (MPH), first surface habitat** (`MOON-BASE-PHASE-2-HABITAT`) | robotic | planned | 🟡 likely |
 | 2030-Q1 → 2030-Q4 | **Artemis VIII (projected)** (`ARTEMIS-VIII`) | crewed | proposed | 🔮 speculative |
 | 2030-Q1 → 2032-Q4 | **Lunar Reactor-1 (LR-1) fission surface power** (`FISSION-SURFACE-POWER`) | robotic | planned | 🔮 speculative |
 
@@ -556,19 +556,22 @@ _Generated from `artemis-manifest.yaml` (v9, as of 2026-11-28). Do not edit by h
 - **Notes:** Projection only.
 - **Sources:** [Spaceflight Now](https://spaceflightnow.com/2026/03/25/nasa-outlines-ambitious-20-billion-plan-for-moon-base/), [NASA](https://www.nasa.gov/moonbase-phases/)
 
-### First surface habitat (Phase 2 "Build and Expand")  
-`MOON-BASE-PHASE-2-HABITAT` · robotic · proposed · 🔮 speculative
+### Multi-Purpose Habitation module (MPH), first surface habitat  
+`MOON-BASE-PHASE-2-HABITAT` · robotic · planned · 🟡 likely
 
-- **Target:** Phase 2 (2029–2032)
-- **Provider:** TBD
+- **Target:** No date given (NASA-ASI agreement signed 2026-12-08); Phase 2 (2029–2032) assumed
+- **Provider:** ASI designs and develops; NASA integrates, launches and delivers to the surface
 - **Destination:** Lunar south pole base site
 - **Objectives:**
-  - Habitat and infrastructure supporting regular astronaut operations
-- **Toward the base:** The base itself.
+  - Pressurized South Pole habitat for US and international crews, stays up to 30 days
+  - ECLSS, galley and food storage, sleeping quarters, hygiene, communications, science
+  - Lets crews travel farther within the South Pole region
+- **Toward the base:** The base itself; first habitat hardware with a named builder.
 - **Contract hooks:**
-  - Cargo landing of a habitat module; later crewed contract to occupy it for N days.
-- **Notes:** NASA has published phase goals, not hardware. Re-check for I-Hab repurposing and partner (ESA/JAXA/CSA) contributions.
-- **Sources:** [NASA](https://www.nasa.gov/moonbase-phases/), [Spaceflight Now](https://spaceflightnow.com/2026/03/25/nasa-outlines-ambitious-20-billion-plan-for-moon-base/)
+  - Cargo landing of the MPH module at the base site; later crewed contract to live in it for up to 30 days.
+  - Two Italian (ASI) astronaut seats on future surface missions, as NASA's return for the module.
+- **Notes:** NASA-ASI agreement signed 2026-12-08 at the Italian embassy in Washington (Isaacman and ASI Special Commissioner Cospito); NASA calls it the first major Moon Base partnership. NASA intends to give ASI two astronaut flight opportunities. The release gives no launch date, phase, crew size, mass, power or design life, so the window stays the Phase 2 assumption. Whether ESA's I-Hab work feeds this module is not stated.
+- **Sources:** [NASA](https://www.nasa.gov/moonbase-phases/), [Spaceflight Now](https://spaceflightnow.com/2026/03/25/nasa-outlines-ambitious-20-billion-plan-for-moon-base/), [NASA](https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/)
 
 ### JAXA/Toyota pressurised rover ("Lunar Cruiser")  
 `JAXA-PRESSURIZED-ROVER` · robotic · planned · 🔮 speculative
@@ -688,6 +691,7 @@ NASA buys delivery as a service: a commercial provider carries NASA payloads to 
 - `nasa-2026-06-30-clps`: [NASA Awards More Moon Base Science, Previews New Opportunities](https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/) (NASA, 2026-06-30)
 - `nasa-2026-07-24-capstone2`: [NASA Announces New Spacecraft Technology Demonstration Mission at Moon](https://www.nasa.gov/directorates/rtmd/nasa-announces-new-spacecraft-technology-demonstration-mission-at-moon/) (NASA, 2026-07-24)
 - `advancedspace-2026-08`: [Advanced Space Completes Critical Design Review Milestone for CAPSTONE 02](https://advancedspace.com/advanced-space-completes-critical-design-review-milestone-for-capstone-02/) (Advanced Space, 2026-08)
+- `nasa-2026-12-08-asi-mph`: [NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat](https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/) (NASA, 2026-12-08)
 - `nasa-2026-11-23-lr1`: [NASA Seeks Partners to Design First Nuclear Reactor for the Moon](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) (NASA, 2026-11-23)
 - `ans-2026-11-lr1`: [NASA solicits lunar reactor proposals](https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/) (American Nuclear Society, 2026-11)
 - `nasa-glenn-fsp`: [Fission Surface Power](https://www.nasa.gov/glenn/fsps) (NASA, 2026)
