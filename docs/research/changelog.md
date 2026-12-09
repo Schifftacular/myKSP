@@ -1,5 +1,11 @@
 # Manifest changelog
 
+## v10 — 2026-12-09 (daily check)
+
+Source: NASA release "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat" (2026-12-08).
+
+- `MOON-BASE-PHASE-2-HABITAT`: now the Multi-Purpose Habitation module (MPH). ASI designs and builds it; NASA integrates, launches and lands it at the South Pole. Crews can stay up to 30 days, and NASA intends two ASI astronaut seats in return. Status proposed → planned, confidence speculative → likely. There is no launch date, so the window stays Phase 2 (2029–2032).
+
 ## v9 — 2026-11-28 (daily check)
 
 Source: NASA release "NASA Seeks Partners to Design First Nuclear Reactor for the Moon" (2026-11-23), ANS Nuclear Newswire.
