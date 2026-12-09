@@ -1,7 +1,7 @@
 {
   "generated_by": "contracts/tools/build_contract_meta.py",
-  "manifest_version": 9,
-  "manifest_as_of": "2026-11-28",
+  "manifest_version": 10,
+  "manifest_as_of": "2026-12-09",
   "phases": [
     {
       "id": "heritage",
@@ -500,7 +500,7 @@
       "missions": [
         {
           "id": "MOON-BASE-PHASE-2-HABITAT",
-          "name": "First surface habitat (Phase 2 \"Build and Expand\")"
+          "name": "Multi-Purpose Habitation module (MPH), first surface habitat"
         }
       ],
       "phase": "moon_base_phase_2",
@@ -508,7 +508,7 @@
         "start": "2029-Q3",
         "end": "2032-Q4"
       },
-      "confidence": "speculative"
+      "confidence": "likely"
     },
     "MKSP_Base_PressurizedRover": {
       "title": "Pressurized Rover Expedition",
@@ -540,7 +540,7 @@
       "missions": [
         {
           "id": "MOON-BASE-PHASE-2-HABITAT",
-          "name": "First surface habitat (Phase 2 \"Build and Expand\")"
+          "name": "Multi-Purpose Habitation module (MPH), first surface habitat"
         },
         {
           "id": "clps_cadence",
@@ -556,7 +556,7 @@
         "start": "2029-Q3",
         "end": "2032-Q4"
       },
-      "confidence": "speculative"
+      "confidence": "likely"
     },
     "MKSP_Artemis8": {
       "title": "Artemis VIII: Through the Lunar Night",
