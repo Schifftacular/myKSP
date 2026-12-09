@@ -1,5 +1,64 @@
 # Manifest changelog
 
+## v10 — 2026-12-09 (daily check)
+
+Source: NASA release "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat" (2026-12-08).
+
+- `MOON-BASE-PHASE-2-HABITAT`: now the Multi-Purpose Habitation module (MPH). ASI designs and builds it; NASA integrates, launches and lands it at the South Pole. Crews can stay up to 30 days, and NASA intends two ASI astronaut seats in return. Status proposed → planned, confidence speculative → likely. There is no launch date, so the window stays Phase 2 (2029–2032).
+
+## v9 — 2026-11-28 (daily check)
+
+Source: NASA release "NASA Seeks Partners to Design First Nuclear Reactor for the Moon" (2026-11-23), ANS Nuclear Newswire.
+
+- `FISSION-SURFACE-POWER`: now Lunar Reactor-1 (LR-1). The final RFP is out: 20 kWe (was ~40 kWe), closed Brayton, HALEU, launch-ready by 2030, at least 5 years on the surface. Proposals are due 2026-12-21. Window and confidence are unchanged; there is no award yet.
+- `fission_power_2030`: rewritten to match.
+
+## v8 — 2026-11-17 (daily check)
+
+No new NASA announcements. Backfilled:
+- New world-state key `prism_2026_payloads`: three CLPS science payloads NASA picked on 2026-09-30 (LEMS-SP, GIMLI at the Marius Hills pit, DISCO). No provider or date yet.
+
+## v7 — 2026-11-15 (daily check)
+
+- `STARSHIP-PROP-TRANSFER-DEMO`: notes record Starship Flight 15 (2026-11-14). It was the first ship catch after an orbital flight, and the booster was lost. Window unchanged (early 2027).
+
+## v6 — 2026-11-14 (daily check)
+
+No new NASA announcements since v5. Backfilled context:
+- `NEW-GLENN-RTF`: notes that NASA wants Blue Moon MK1 (and maybe MK2) moved off New Glenn, though no replacement rocket is named, and that NASA supports second-stage hot fires at Stennis B-2. Dates unchanged.
+
+## v5 — 2026-11-10 (daily check)
+
+Source: SpacePolicyOnline 2026-11-09 report on NASA's Nov 7 briefing.
+
+- `MOON-BASE-II`: delayed to NET January 2027 (NASA's García-Galán). The window moves to 2027-Q1..Q2. No Moon Base mission launches in 2026.
+- `clps_cadence`: NASA expects only four CLPS missions in 2027 (Moon Base I, II, III and one Firefly flight). The 10-per-year rate now starts in 2028.
+- `PROMISE`: note adds the $400M JPL rover commitment.
+
+## v4 — 2026-11-08 (daily check)
+
+Source: NASA release 2026-11-07, "NASA Awards Moon Base Transportation, Technology, Science Projects" (MAX POWER expo, KSC).
+
+Added (contracts: new ids):
+- `PROMISE`: JPL nuclear-powered six-wheel south-pole rover, delivered by Blue Origin on Blue Moon MK1 ($94M + $140M option). Launch late 2028, 18-month mission.
+- `CISLUNAR-COMMS-DEMO`: SpaceX launches comms satellites on Starship to cislunar space in 2028.
+
+Changed:
+- `CAPSTONE-02`, `MOONFALL`: transport now bought through six VADR task orders (~$1.3B, Arrow Science and Technology, Blue Origin, Impulse Space). Dates unchanged.
+- `LUNAR-RELAY-CONSTELLATION`: note links the 2028 demo.
+- `clps_cadence`: CLPS 2.0 awarded to eight companies ($10B max, 10 years); CLPS 1.0 ceiling $4.2B.
+- New world-state keys: `moon_base_transport`, `minicast_power`.
+
+No Moon Base I/II/III or Artemis IV date changes were announced.
+
+Still open: Firefly/IM 2028 sites; ESA I-Hab decision (Dec 2026); Artemis IV crew and lander; exact Shackleton ridge aim point.
+
+## v3 — 2026-11-07 (daily check)
+
+- `PEREGRINE-2`, `PEREGRINE-3`: Gruithuisen Domes site confirmed from Astrobotic's release; payloads listed (LETS, SCALPSS, LRA). No contract change needed.
+- `clps_cadence`: NASA says Phase I has more than twenty robotic landings through 2029.
+- NASA's Moon Base news conference is at 22:00 UTC today (after this check); the next daily check covers it.
+
 ## v2 — 2026-11-07
 
 31 missions (+4), 14 landing sites (new), 58 sources.
