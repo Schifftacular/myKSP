@@ -17,8 +17,8 @@
 #   * Bump `manifest_version` and add a line to changelog.md on every edit.
 #   * Run: python3 tools/validate_manifest.py
 #
-manifest_version: 10
-as_of: "2026-12-09"
+manifest_version: 11
+as_of: "2026-12-14"
 career_goal: >-
   Permanent crewed lunar base at the lunar south pole, mirroring NASA's
   three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032,
@@ -119,6 +119,17 @@ program_context:
       must fly one uncrewed landing before a crewed one.
     confidence: confirmed
     sources: [nasa-2026-10-23-landers, spo-2026-10-23, satnews-2026-11-03]
+  - key: orion_kick_stage_llo
+    fact: >-
+      2026-12-12: NASA is working with Northrop Grumman on a kick stage, a CASTOR 30B solid
+      motor attached to Orion's European Service Module, to put Orion into low lunar orbit on
+      landing missions instead of the previously planned highly elliptical orbits. This cuts the
+      maneuvering Orion and the lander must do before docking. It is a phased proposal, not an
+      award: phase 1 buys long-lead materials and restarts the CASTOR line in Promontory, Utah,
+      with up to 10 motors (test, certification and flight) by 2028. NASA did not name the
+      missions or say whether both landers will use it. No contract value has been given.
+    confidence: likely
+    sources: [nasa-2026-12-12-kick-stage, payload-2026-12-13-kick-stage]
   - key: surface_ops_first_landings
     fact: >-
       Two crew descend, two stay in Orion. First landings target two moonwalks
@@ -305,6 +316,7 @@ missions:
       - Crewed landing contract with two EVA objectives and a minimum surface stay.
       - Starship path: Orion meets a refuelled lander in Earth orbit, lander performs TLI.
       - Blue Moon path: rendezvous in elliptical polar lunar orbit.
+      - "If the kick stage flies (orion_kick_stage_llo): an Orion + solid kick-stage burn straight into low lunar orbit, then docking with the lander there."
     dependencies: [ARTEMIS-III, STARSHIP-HLS-UNCREWED-LANDING, BLUE-MOON-MK2-UNCREWED-LANDING, LTV-DELIVERY]
     candidate_sites: [SP-PEAK-NEAR-CABEUS-B, SP-HAWORTH, SP-MALAPERT-MASSIF, SP-MONS-MOUTON, SP-MONS-MOUTON-PLATEAU, SP-NOBILE-RIM-1, SP-NOBILE-RIM-2, SP-DE-GERLACHE-RIM-2, SP-SLATER-PLAIN]
     sources: [nasa-artemis-iv-page, register-2026-03-09-centaur, nasa-2026-11-04, nasa-2026-10-23-landers, spo-2026-10-23, satnews-2026-11-03, nasa-2026-03-03]
@@ -961,6 +973,8 @@ sources:
   nasa-2026-06-30-clps: {title: "NASA Awards More Moon Base Science, Previews New Opportunities", url: "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/", publisher: NASA, date: 2026-06-30}
   nasa-2026-07-24-capstone2: {title: "NASA Announces New Spacecraft Technology Demonstration Mission at Moon", url: "https://www.nasa.gov/directorates/rtmd/nasa-announces-new-spacecraft-technology-demonstration-mission-at-moon/", publisher: NASA, date: 2026-07-24}
   advancedspace-2026-08: {title: "Advanced Space Completes Critical Design Review Milestone for CAPSTONE 02", url: "https://advancedspace.com/advanced-space-completes-critical-design-review-milestone-for-capstone-02/", publisher: Advanced Space, date: 2026-08}
+  nasa-2026-12-12-kick-stage: {title: "NASA, Northrop Grumman Work Toward Extra Kick for Artemis", url: "https://nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis", publisher: NASA, date: 2026-12-12}
+  payload-2026-12-13-kick-stage: {title: "NASA Eyes Northrop Kick Stage for Artemis Moon Landings", url: "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/", publisher: Payload, date: 2026-12-13}
   nasa-2026-12-08-asi-mph: {title: "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat", url: "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/", publisher: NASA, date: 2026-12-08}
   nasa-2026-11-23-lr1: {title: "NASA Seeks Partners to Design First Nuclear Reactor for the Moon", url: "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/", publisher: NASA, date: 2026-11-23}
   ans-2026-11-lr1: {title: "NASA solicits lunar reactor proposals", url: "https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/", publisher: American Nuclear Society, date: 2026-11}

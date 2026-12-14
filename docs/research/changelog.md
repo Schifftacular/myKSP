@@ -1,5 +1,13 @@
 # Manifest changelog
 
+## v11 — 2026-12-14 (daily check)
+
+Sources: NASA blog "NASA, Northrop Grumman Work Toward Extra Kick for Artemis" (2026-12-12) and Payload (2026-12-13).
+
+- New world-state key `orion_kick_stage_llo`: NASA plans a CASTOR 30B solid kick stage on Orion's service module, so Orion reaches low lunar orbit and meets the lander there instead of in a highly elliptical orbit. It is a phased proposal with up to 10 motors by 2028. No missions are named yet.
+- `ARTEMIS-IV`: added a game hook for this low-lunar-orbit profile. Dates are unchanged.
+- Watching (not added): the Artemis III short-stack tanking test, NET 2026-12-28 (secondary source only); the $2B Artemis supplemental request; the Gateway $2.6B redirect in the stopgap funding bill.
+
 ## v10 — 2026-12-09 (daily check)
 
 Source: NASA release "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat" (2026-12-08).

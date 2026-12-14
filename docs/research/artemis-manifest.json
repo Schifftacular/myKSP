@@ -1,6 +1,6 @@
 {
-  "manifest_version": 10,
-  "as_of": "2026-12-09",
+  "manifest_version": 11,
+  "as_of": "2026-12-14",
   "career_goal": "Permanent crewed lunar base at the lunar south pole, mirroring NASA's three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032, Phase 3 2032+).",
   "program_context": [
     {
@@ -89,6 +89,15 @@
         "nasa-2026-10-23-landers",
         "spo-2026-10-23",
         "satnews-2026-11-03"
+      ]
+    },
+    {
+      "key": "orion_kick_stage_llo",
+      "fact": "2026-12-12: NASA is working with Northrop Grumman on a kick stage, a CASTOR 30B solid motor attached to Orion's European Service Module, to put Orion into low lunar orbit on landing missions instead of the previously planned highly elliptical orbits. This cuts the maneuvering Orion and the lander must do before docking. It is a phased proposal, not an award: phase 1 buys long-lead materials and restarts the CASTOR line in Promontory, Utah, with up to 10 motors (test, certification and flight) by 2028. NASA did not name the missions or say whether both landers will use it. No contract value has been given.",
+      "confidence": "likely",
+      "sources": [
+        "nasa-2026-12-12-kick-stage",
+        "payload-2026-12-13-kick-stage"
       ]
     },
     {
@@ -361,7 +370,8 @@
         },
         {
           "Blue Moon path": "rendezvous in elliptical polar lunar orbit."
-        }
+        },
+        "If the kick stage flies (orion_kick_stage_llo): an Orion + solid kick-stage burn straight into low lunar orbit, then docking with the lander there."
       ],
       "dependencies": [
         "ARTEMIS-III",
@@ -1744,6 +1754,18 @@
       "url": "https://advancedspace.com/advanced-space-completes-critical-design-review-milestone-for-capstone-02/",
       "publisher": "Advanced Space",
       "date": "2026-08"
+    },
+    "nasa-2026-12-12-kick-stage": {
+      "title": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
+      "url": "https://nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis",
+      "publisher": "NASA",
+      "date": "2026-12-12"
+    },
+    "payload-2026-12-13-kick-stage": {
+      "title": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings",
+      "url": "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/",
+      "publisher": "Payload",
+      "date": "2026-12-13"
     },
     "nasa-2026-12-08-asi-mph": {
       "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
