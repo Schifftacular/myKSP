@@ -7,7 +7,7 @@
 # pre-2026 missions kept because RP2000 careers start on 2000-01-01.
 
 manifest: docs/research/artemis-manifest.yaml
-manifest_version_reviewed: 11   # as_of 2026-12-14 (orion_kick_stage_llo world state; no id or window changes)
+manifest_version_reviewed: 12   # as_of 2026-12-16 (esa_rome_2026 world state; no id or window changes)
 
 missions:
   ARTEMIS-II: [MKSP_Artemis2]

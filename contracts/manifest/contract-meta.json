@@ -1,7 +1,7 @@
 {
   "generated_by": "contracts/tools/build_contract_meta.py",
-  "manifest_version": 11,
-  "manifest_as_of": "2026-12-14",
+  "manifest_version": 12,
+  "manifest_as_of": "2026-12-16",
   "phases": [
     {
       "id": "heritage",
