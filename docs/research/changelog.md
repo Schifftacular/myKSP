@@ -1,5 +1,13 @@
 # Manifest changelog
 
+## v12 — 2026-12-16 (daily check)
+
+Sources: the ESA IMM26 resolution (reposted), IO+ and AGEEI reports on the Rome ministerial (2026-12-15).
+
+- New world-state key `esa_rome_2026`: Europe will build its own robotic lunar capability while staying in Artemis. Argonaut is to land at the South Pole, first mission 2030. No I-Hab decision was reported, and budgets wait for CM28 in 2028.
+- `gateway_paused`: no longer says I-Hab would be decided in Rome.
+- Still open: ESA's official press release for IMM26, and whether I-Hab feeds the Moon Base habitat.
+
 ## v11 — 2026-12-14 (daily check)
 
 Sources: NASA blog "NASA, Northrop Grumman Work Toward Extra Kick for Artemis" (2026-12-12) and Payload (2026-12-13).

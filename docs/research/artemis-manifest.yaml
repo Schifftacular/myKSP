@@ -17,8 +17,8 @@
 #   * Bump `manifest_version` and add a line to changelog.md on every edit.
 #   * Run: python3 tools/validate_manifest.py
 #
-manifest_version: 11
-as_of: "2026-12-14"
+manifest_version: 12
+as_of: "2026-12-16"
 career_goal: >-
   Permanent crewed lunar base at the lunar south pole, mirroring NASA's
   three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032,
@@ -35,11 +35,22 @@ program_context:
       no NRHO station in the plan. HALO hardware is being converted by Northrop
       Grumman into three Lunar Infrastructure Demo (LID) surface missions. PPE is being
       repurposed as the propulsion element of the SR-1 Freedom nuclear-electric spacecraft
-      (~Dec 2028, not lunar). ESA continues I-Hab through critical design review and decides
-      on repurposing at its Dec 2026 interim ministerial. CSA repurposes Canadarm3 for
+      (~Dec 2028, not lunar). ESA continues I-Hab through critical design review; its
+      Dec 2026 Rome ministerial made no I-Hab repurposing decision (see esa_rome_2026). CSA repurposes Canadarm3 for
       surface robotics.
     confidence: confirmed
     sources: [sfn-2026-03-25, sfn-2026-08-06, sciam-2026-03-24, nsf-2026-03-gateway, esf-2026-06-gateway, mda-2026-08-06]
+  - key: esa_rome_2026
+    fact: >-
+      ESA's Intermediate Ministerial Meeting in Rome (2026-12-15) adopted a resolution to speed up
+      Europe's own robotic lunar capability while still contributing to Artemis. Named lunar goals
+      are transportation, landing, communications and navigation (Moonlight), and surface
+      operations. The main stated objective is to land Argonaut, a European robotic lander, at the
+      South Pole, with its first mission planned for 2030. No I-Hab repurposing decision was
+      reported. Programmes and budgets are left to the CM28 ministerial in 2028. ESA's own press
+      release was not found yet; facts come from press reports and a reposted resolution text.
+    confidence: likely
+    sources: [esa-imm26-resolution, ioplus-2026-12-imm26, ageei-2026-12-imm26]
   - key: sls_block1_only
     fact: >-
       SLS Block 1B, Block 2, the Exploration Upper Stage and Mobile Launcher 2 were
@@ -973,6 +984,9 @@ sources:
   nasa-2026-06-30-clps: {title: "NASA Awards More Moon Base Science, Previews New Opportunities", url: "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/", publisher: NASA, date: 2026-06-30}
   nasa-2026-07-24-capstone2: {title: "NASA Announces New Spacecraft Technology Demonstration Mission at Moon", url: "https://www.nasa.gov/directorates/rtmd/nasa-announces-new-spacecraft-technology-demonstration-mission-at-moon/", publisher: NASA, date: 2026-07-24}
   advancedspace-2026-08: {title: "Advanced Space Completes Critical Design Review Milestone for CAPSTONE 02", url: "https://advancedspace.com/advanced-space-completes-critical-design-review-milestone-for-capstone-02/", publisher: Advanced Space, date: 2026-08}
+  esa-imm26-resolution: {title: "ESA Resolution on Boosting European Space Exploration (repost)", url: "https://douglasmmessier.substack.com/p/esa-resolution-on-boosting-european", publisher: Parabolic Arc (Doug Messier), date: 2026-12-15}
+  ioplus-2026-12-imm26: {title: "ESA takes step toward independent European spaceflight", url: "https://ioplus.nl/en/posts/esa-takes-step-toward-independent-european-spaceflight", publisher: IO+, date: 2026-12-15}
+  ageei-2026-12-imm26: {title: "Spazio: IMM26, conclusa la Ministeriale ESA", url: "https://ageei.eu/spazio-imm26-conclusa-la-ministeriale-esa-urso-ridurre-la-dipendenza-aumentare-lautonomia-in-orbita", publisher: AGEEI, date: 2026-12-15}
   nasa-2026-12-12-kick-stage: {title: "NASA, Northrop Grumman Work Toward Extra Kick for Artemis", url: "https://nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis", publisher: NASA, date: 2026-12-12}
   payload-2026-12-13-kick-stage: {title: "NASA Eyes Northrop Kick Stage for Artemis Moon Landings", url: "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/", publisher: Payload, date: 2026-12-13}
   nasa-2026-12-08-asi-mph: {title: "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat", url: "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/", publisher: NASA, date: 2026-12-08}
