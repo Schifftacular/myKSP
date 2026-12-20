@@ -1,5 +1,14 @@
 # Manifest changelog
 
+## v13 — 2026-12-20 (daily check)
+
+Source: NASA "Human Exploration Architecture 2026 Update" summary (published 2026-12-15, NP-2026-12-6897-HQ).
+
+- New world-state key `moon_base_phase_goals`: NASA's measurable goals for each Moon Base phase, such as three landing vendors, 3–5 kW microgrids at three sites, rovers with more than 10 km range, and a 2-crew 28-day habitat in Phase 3 growing to 4 crew continuously. These are good contract thresholds.
+- `MOON-BASE-PHASE-2-HABITAT`: the window now runs to 2033-Q4, because the architecture puts the first stationary habitat goal in Phase 3. The id is unchanged.
+- Confirmed in the same document, already in the manifest: the Artemis III crew and its 2027 LEO test, CAPSTONE 02, miniCAST, MoonFall, PROMISE and LR-1.
+- Still watching: H.R. 7273 NASA Authorization Act. The agreed text is out (lunar outpost by 2030-12-31, ISS to 2032), but there is no floor vote yet. Also the LR-1 proposals, due 2026-12-21.
+
 ## v12 — 2026-12-16 (daily check)
 
 Sources: the ESA IMM26 resolution (reposted), IO+ and AGEEI reports on the Rome ministerial (2026-12-15).

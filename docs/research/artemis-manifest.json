@@ -1,6 +1,6 @@
 {
-  "manifest_version": 12,
-  "as_of": "2026-12-16",
+  "manifest_version": 13,
+  "as_of": "2026-12-20",
   "career_goal": "Permanent crewed lunar base at the lunar south pole, mirroring NASA's three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032, Phase 3 2032+).",
   "program_context": [
     {
@@ -81,6 +81,14 @@
       "confidence": "likely",
       "sources": [
         "nasa-2026-09-30-prism"
+      ]
+    },
+    {
+      "key": "moon_base_phase_goals",
+      "fact": "NASA Human Exploration Architecture, 2026 update (published 2026-12-15) sets measurable Moon Base goals. Phase 1: at least three dissimilar vendors each land payloads at least twice; crewed landings validate landers and EVA; 13 priority data gaps (thermal, radiation, lighting, regolith) plus site reconnaissance; at least two power systems over 1 kW that survive nights longer than 120 h; two mid-scale rovers. Phase 2: three vendors deliver multi-ton cargo with offloading on a regular basis; power microgrids at three or more sites giving at least 3-5 kW continuous through 120-354 h shadows; crewed rovers with more than 10 km range per charge; 2-ton palletized logistics; relay comms for crew outside direct-to-Earth view; pressurized volume for 2 crew for weeks. Phase 3: a stationary habitat for 2 crew up to 28 days, then 4 crew up to 28 days, then 4 crew continuously, with 4-ton pressurized cargo. The base is spread over many square kilometres (\"island chains\"), not one dense site.",
+      "confidence": "confirmed",
+      "sources": [
+        "nasa-2026-12-15-architecture"
       ]
     },
     {
@@ -1137,10 +1145,10 @@
       "provider": "ASI designs and develops; NASA integrates, launches and delivers to the surface",
       "status": "planned",
       "confidence": "likely",
-      "target": "No date given (NASA-ASI agreement signed 2026-12-08); Phase 2 (2029–2032) assumed",
+      "target": "No date given (NASA-ASI agreement signed 2026-12-08); late Phase 2 to early Phase 3 assumed",
       "window": {
         "start": "2029-Q3",
-        "end": "2032-Q4"
+        "end": "2033-Q4"
       },
       "destination": "Lunar south pole base site",
       "objectives": [
@@ -1156,9 +1164,10 @@
       "sources": [
         "nasa-moonbase-phases",
         "sfn-2026-03-25",
-        "nasa-2026-12-08-asi-mph"
+        "nasa-2026-12-08-asi-mph",
+        "nasa-2026-12-15-architecture"
       ],
-      "notes": "NASA-ASI agreement signed 2026-12-08 at the Italian embassy in Washington (Isaacman and ASI Special Commissioner Cospito); NASA calls it the first major Moon Base partnership. NASA intends to give ASI two astronaut flight opportunities. The release gives no launch date, phase, crew size, mass, power or design life, so the window stays the Phase 2 assumption. Whether ESA's I-Hab work feeds this module is not stated."
+      "notes": "The 2026-12-15 architecture update calls the MPH the initial surface habitat element and lists \"support 2 crew ... in a stationary habitat for up to 28 days\" as the first Phase 3 goal (Phase 2 covers 2-crew pressurized volume, likely mobile). So the window now runs into 2033; the id and phase field are unchanged. NASA-ASI agreement signed 2026-12-08 at the Italian embassy in Washington (Isaacman and ASI Special Commissioner Cospito); NASA calls it the first major Moon Base partnership. NASA intends to give ASI two astronaut flight opportunities. The release gives no launch date, phase, crew size, mass, power or design life, so the window stays the Phase 2 assumption. Whether ESA's I-Hab work feeds this module is not stated."
     },
     {
       "id": "JAXA-PRESSURIZED-ROVER",
@@ -1794,6 +1803,12 @@
       "url": "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/",
       "publisher": "Payload",
       "date": "2026-12-13"
+    },
+    "nasa-2026-12-15-architecture": {
+      "title": "Human Exploration Architecture 2026 Update (NP-2026-12-6897-HQ)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/2026-architecture-update.pdf",
+      "publisher": "NASA",
+      "date": "2026-12-15"
     },
     "nasa-2026-12-08-asi-mph": {
       "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
