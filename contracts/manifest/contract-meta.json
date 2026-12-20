@@ -1,7 +1,7 @@
 {
   "generated_by": "contracts/tools/build_contract_meta.py",
-  "manifest_version": 12,
-  "manifest_as_of": "2026-12-16",
+  "manifest_version": 13,
+  "manifest_as_of": "2026-12-20",
   "phases": [
     {
       "id": "heritage",
@@ -370,6 +370,10 @@
         {
           "id": "LID-3",
           "name": "Lunar Infrastructure Demo 3 (HALO-derived)"
+        },
+        {
+          "id": "moon_base_phase_goals",
+          "name": "moon_base_phase_goals"
         }
       ],
       "phase": "moon_base_phase_1",
@@ -483,6 +487,10 @@
         {
           "id": "ARTEMIS-VII",
           "name": "Artemis VII (projected)"
+        },
+        {
+          "id": "moon_base_phase_goals",
+          "name": "moon_base_phase_goals"
         }
       ],
       "phase": "moon_base_phase_2",
@@ -506,7 +514,7 @@
       "phase": "moon_base_phase_2",
       "window": {
         "start": "2029-Q3",
-        "end": "2032-Q4"
+        "end": "2033-Q4"
       },
       "confidence": "likely"
     },
@@ -523,6 +531,10 @@
         {
           "id": "moon_base_program",
           "name": "moon_base_program"
+        },
+        {
+          "id": "moon_base_phase_goals",
+          "name": "moon_base_phase_goals"
         }
       ],
       "phase": "moon_base_phase_2",
@@ -554,7 +566,7 @@
       "phase": "moon_base_phase_2",
       "window": {
         "start": "2029-Q3",
-        "end": "2032-Q4"
+        "end": "2033-Q4"
       },
       "confidence": "likely"
     },
@@ -567,6 +579,10 @@
         {
           "id": "ARTEMIS-VIII",
           "name": "Artemis VIII (projected)"
+        },
+        {
+          "id": "moon_base_phase_goals",
+          "name": "moon_base_phase_goals"
         }
       ],
       "phase": "moon_base_phase_2",
@@ -622,6 +638,10 @@
         {
           "id": "moon_base_program",
           "name": "moon_base_program"
+        },
+        {
+          "id": "moon_base_phase_goals",
+          "name": "moon_base_phase_goals"
         }
       ],
       "phase": "moon_base_phase_3",
