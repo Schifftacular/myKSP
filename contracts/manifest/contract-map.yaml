@@ -7,7 +7,7 @@
 # pre-2026 missions kept because RP2000 careers start on 2000-01-01.
 
 manifest: docs/research/artemis-manifest.yaml
-manifest_version_reviewed: 13   # as_of 2026-12-20 (moon_base_phase_goals; Phase 2 habitat window ends 2033-Q4)
+manifest_version_reviewed: 14   # as_of 2026-12-24 (nasa_authorization_2026 world state; no id or window changes)
 
 missions:
   ARTEMIS-II: [MKSP_Artemis2]
@@ -47,6 +47,7 @@ program_context:
   landing_cadence: [MKSP_Ops_CrewRotation]
   clps_cadence: [MKSP_CLPS_Delivery, MKSP_Ops_Resupply]
   moon_base_phase_goals: [MKSP_LID_Node, MKSP_Base_PressurizedRover, MKSP_Artemis7, MKSP_Artemis8, MKSP_Base_Permanent]   # power through nights, >10 km rover, 28-day then continuous crew stays
+  nasa_authorization_2026: [MKSP_Base_Habitat, MKSP_Base_FissionPower, MKSP_Base_Permanent]   # outpost elements by 2030-12-31: the legal mandate for the base chain
   moon_base_transport: [MKSP_CLPS_MoonFall, MKSP_Precursor_CAPSTONE02, MKSP_Ops_Resupply]   # VADR task orders
   minicast_power: [MKSP_Base_FissionPower]
   prism_2026_payloads: [MKSP_CLPS_Delivery]   # LEMS-SP, GIMLI, DISCO: no provider or date yet; CLPS delivery contract covers payload landings

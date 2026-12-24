@@ -1,7 +1,7 @@
 {
   "generated_by": "contracts/tools/build_contract_meta.py",
-  "manifest_version": 13,
-  "manifest_as_of": "2026-12-20",
+  "manifest_version": 14,
+  "manifest_as_of": "2026-12-24",
   "phases": [
     {
       "id": "heritage",
@@ -509,6 +509,10 @@
         {
           "id": "MOON-BASE-PHASE-2-HABITAT",
           "name": "Multi-Purpose Habitation module (MPH), first surface habitat"
+        },
+        {
+          "id": "nasa_authorization_2026",
+          "name": "nasa_authorization_2026"
         }
       ],
       "phase": "moon_base_phase_2",
@@ -603,6 +607,10 @@
           "name": "Lunar Reactor-1 (LR-1) fission surface power"
         },
         {
+          "id": "nasa_authorization_2026",
+          "name": "nasa_authorization_2026"
+        },
+        {
           "id": "minicast_power",
           "name": "minicast_power"
         }
@@ -642,6 +650,10 @@
         {
           "id": "moon_base_phase_goals",
           "name": "moon_base_phase_goals"
+        },
+        {
+          "id": "nasa_authorization_2026",
+          "name": "nasa_authorization_2026"
         }
       ],
       "phase": "moon_base_phase_3",
