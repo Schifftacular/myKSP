@@ -1,5 +1,12 @@
 # Manifest changelog
 
+## v14 — 2026-12-24 (daily check)
+
+Sources: SpacePolicyOnline "Senate Clears NASA Authorization, Now to the President" (2026-12-18) and its 2026-12-08 bill-text article; SatNews (2026-12-21).
+
+- New world-state key `nasa_authorization_2026`: H.R. 7273 has passed Congress. It directs a lunar surface outpost with initial elements by 2030-12-31, extends ISS to 2032, and authorizes about $26.1B. It awaits signature, so confidence is likely. No mission ids changed.
+- Still watching: the signature, the LR-1 award (proposals were due 2026-12-21), the Artemis III wet dress, and the FY2027 appropriation.
+
 ## v13 — 2026-12-20 (daily check)
 
 Source: NASA "Human Exploration Architecture 2026 Update" summary (published 2026-12-15, NP-2026-12-6897-HQ).
