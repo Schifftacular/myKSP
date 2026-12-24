@@ -1,6 +1,6 @@
 {
-  "manifest_version": 13,
-  "as_of": "2026-12-20",
+  "manifest_version": 14,
+  "as_of": "2026-12-24",
   "career_goal": "Permanent crewed lunar base at the lunar south pole, mirroring NASA's three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032, Phase 3 2032+).",
   "program_context": [
     {
@@ -145,6 +145,16 @@
         "nasa-glenn-fsp",
         "nasa-2026-11-23-lr1",
         "ans-2026-11-lr1"
+      ]
+    },
+    {
+      "key": "nasa_authorization_2026",
+      "fact": "NASA Authorization Act of 2026 (H.R. 7273) has passed Congress: agreed text 2026-12-08, House 413-10, Senate by unanimous consent 2026-12-18. It is now with the President and not yet confirmed signed. It directs NASA to set up a lunar surface outpost with initial elements in place by 2030-12-31, extends ISS authority to 2032, and authorizes about $26.1B for FY2027. An authorization sets policy, not money: NASA still runs on a continuing resolution at FY2026 rates. In game, use it as the legal mandate behind the permanent-base goal.",
+      "confidence": "likely",
+      "sources": [
+        "spo-2026-12-18-auth-cleared",
+        "spo-2026-12-08-auth-text",
+        "satnews-2026-12-21-auth"
       ]
     },
     {
@@ -1803,6 +1813,24 @@
       "url": "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/",
       "publisher": "Payload",
       "date": "2026-12-13"
+    },
+    "spo-2026-12-18-auth-cleared": {
+      "title": "Senate Clears NASA Authorization, Now to the President",
+      "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/",
+      "publisher": "SpacePolicyOnline",
+      "date": "2026-12-18"
+    },
+    "spo-2026-12-08-auth-text": {
+      "title": "House and Senate Committees Release New NASA Authorization Bill",
+      "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
+      "publisher": "SpacePolicyOnline",
+      "date": "2026-12-08"
+    },
+    "satnews-2026-12-21-auth": {
+      "title": "Congress Passes NASA Authorization Act of 2026, Extending ISS Authority to 2032",
+      "url": "https://satnews.com/2026/12/21/congress-passes-nasa-authorization-act-of-2026-extending-iss-authority-to-2032/",
+      "publisher": "SatNews",
+      "date": "2026-12-21"
     },
     "nasa-2026-12-15-architecture": {
       "title": "Human Exploration Architecture 2026 Update (NP-2026-12-6897-HQ)",
