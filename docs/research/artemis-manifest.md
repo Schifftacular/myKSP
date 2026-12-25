@@ -1,6 +1,6 @@
 # NASA lunar mission manifest, now through 2030
 
-_Generated from `artemis-manifest.yaml` (v14, as of 2026-12-24). Do not edit by hand: run `python3 tools/render_manifest.py`._
+_Generated from `artemis-manifest.yaml` (v15, as of 2026-12-25). Do not edit by hand: run `python3 tools/render_manifest.py`._
 
 **Career goal:** Permanent crewed lunar base at the lunar south pole, mirroring NASA's three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032, Phase 3 2032+).
 
@@ -27,7 +27,7 @@ _Generated from `artemis-manifest.yaml` (v14, as of 2026-12-24). Do not edit by 
 | 2028-Q1 → 2028-Q4 | **Cislunar Communications Deployment Demonstration** (`CISLUNAR-COMMS-DEMO`) | robotic | planned | 🟡 likely |
 | 2028-Q1 → 2028-Q4 | **MoonFall** (`MOONFALL`) | robotic | planned | 🟡 likely |
 | 2028-Q1 → 2029-Q2 | **Blue Ghost Mission 3** (`BLUE-GHOST-M3`) | robotic | planned | 🟡 likely |
-| 2028-Q1 → 2029-Q4 | **Lunar Infrastructure Demo 1 (HALO-derived)** (`LID-1`) | robotic | planned | 🟡 likely |
+| 2028-Q1 → 2029-Q4 | **Lunar Infrastructure Demo 1 (HALO-derived)** (`LID-1`) | robotic | scheduled | ✅ confirmed |
 | 2028-Q1 → 2030-Q4 | **NASA lunar comms and navigation relay constellation** (`LUNAR-RELAY-CONSTELLATION`) | robotic | proposed | 🔮 speculative |
 | 2028-Q2 → 2029-Q1 | **Peregrine Mission Two** (`PEREGRINE-2`) | robotic | planned | 🟡 likely |
 | 2028-Q2 → 2029-Q1 | **Peregrine Mission Three** (`PEREGRINE-3`) | robotic | planned | 🟡 likely |
@@ -55,6 +55,7 @@ _Generated from `artemis-manifest.yaml` (v14, as of 2026-12-24). Do not edit by 
 - **moon_base_transport** (✅ confirmed): 2026-11-07: six VADR task orders (about $1.3B combined) to Arrow Science and Technology, Blue Origin and Impulse Space to integrate and carry Moon Base cargo: CAPSTONE 02 to deep space, MoonFall and more Phase 1 assets to the south pole, and cislunar orbital-transfer demos. Launchers named: New Glenn, Terran R, Falcon 9. In-space transport: Blue Origin, Firefly, Impulse Space, Quantum Space. NASA did not say which order covers which mission. _Sources: [NASA](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/)_
 - **prism_2026_payloads** (🟡 likely): NASA (2026-09-30) picked three PRISM science payloads for future CLPS Moon Base deliveries, with no provider or date named: LEMS-SP (UMBC; south-pole station monitoring micrometeoroids, exosphere volatiles and moonquakes), GIMLI (PSI; ground radar/geophysics at the Marius Hills pit to look for a lava tube that could shelter crews), and DISCO (NASA Ames; first ground measurements of ice in micro cold traps, plus plume-surface effects). Useful as science-payload contract hooks. _Sources: [NASA](https://www.nasa.gov/news-release/nasa-adds-new-science-investigations-for-moon-base/)_
 - **moon_base_phase_goals** (✅ confirmed): NASA Human Exploration Architecture, 2026 update (published 2026-12-15) sets measurable Moon Base goals. Phase 1: at least three dissimilar vendors each land payloads at least twice; crewed landings validate landers and EVA; 13 priority data gaps (thermal, radiation, lighting, regolith) plus site reconnaissance; at least two power systems over 1 kW that survive nights longer than 120 h; two mid-scale rovers. Phase 2: three vendors deliver multi-ton cargo with offloading on a regular basis; power microgrids at three or more sites giving at least 3-5 kW continuous through 120-354 h shadows; crewed rovers with more than 10 km range per charge; 2-ton palletized logistics; relay comms for crew outside direct-to-Earth view; pressurized volume for 2 crew for weeks. Phase 3: a stationary habitat for 2 crew up to 28 days, then 4 crew up to 28 days, then 4 crew continuously, with 4-ton pressurized cargo. The base is spread over many square kilometres ("island chains"), not one dense site. _Sources: [NASA](https://www.nasa.gov/wp-content/uploads/2026/10/2026-architecture-update.pdf)_
+- **surface_mating_systems** (✅ confirmed): NASA (2026-12-21) gave Astrolab, Max Space and Vast about $13.5M combined to develop concepts and engineering analysis for surface mating systems. These are connectors that join future habitat and logistics elements in Phase 3 (2030s). Ground tests and demos are due by 2027-09-30. In game, docking and berthing modules on the surface is a Phase 3 skill. _Sources: [NASA](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/)_
 - **minicast_power** (🟡 likely): miniCAST (Mini-Communications and Solar Tower): NASA buys commercial components, with Honeybee Robotics (energy storage), Redwire (power generation) and Yank Technologies (wireless power transfer). Marshall assembles and tests. Work starts "within months"; a call for fully integrated power systems is expected early 2027. A NextSTEP-3 B directed call will target Moon Base data gaps. No flight date yet. _Sources: [NASA](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/)_
 - **two_lander_strategy** (✅ confirmed): Both SpaceX Starship HLS and Blue Origin Blue Moon MK2 are in the plan; neither is assigned to a specific landing as of 2026-10-23. Starship reaches the Moon by refuelling in LEO (tanker count estimates range 6–8 to 22) and then carries itself to low lunar orbit to meet Orion. Blue Moon MK2 uses three Blue Moon MK1 derived transfer stages to reach an elliptical polar lunar orbit. Each provider must fly one uncrewed landing before a crewed one. _Sources: [NASA](https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/), [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/), [SatNews](https://satnews.com/2026/11/03/nasa-graphic-outlines-artemis-iv-starship-refueling-architecture-as-launch-estimates-vary/)_
 - **orion_kick_stage_llo** (🟡 likely): 2026-12-12: NASA is working with Northrop Grumman on a kick stage, a CASTOR 30B solid motor attached to Orion's European Service Module, to put Orion into low lunar orbit on landing missions instead of the previously planned highly elliptical orbits. This cuts the maneuvering Orion and the lander must do before docking. It is a phased proposal, not an award: phase 1 buys long-lead materials and restarts the CASTOR line in Promontory, Utah, with up to 10 motors (test, certification and flight) by 2028. NASA did not name the missions or say whether both landers will use it. No contract value has been given. _Sources: [NASA](https://nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis), [Payload](https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/)_
@@ -220,7 +221,7 @@ _Generated from `artemis-manifest.yaml` (v14, as of 2026-12-24). Do not edit by 
 - **Contract hooks:**
   - Land a lander that deploys a small rover; rover drive-distance objective.
 - **Notes:** Environmental testing at JPL finished 2026-10-13. NASA's García-Galán (2026-11-07) said Griffin "will not launch until January at the earliest" (lunar launch windows, engine testing). No Moon Base mission launches in 2026.
-- **Sources:** [NASA](https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/), [NASA](https://www.nasa.gov/moonbase-phases/), [NASA](https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/), [Wikipedia](https://en.wikipedia.org/wiki/Griffin_Mission_One), [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/)
+- **Sources:** [NASA](https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/), [NASA](https://www.nasa.gov/moonbase-phases/), [NASA](https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/), [Wikipedia](https://en.wikipedia.org/wiki/Griffin_Mission_One), [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/), [NASA](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/)
 
 ### Moon Base III — IM-3 "Trinity"  
 `MOON-BASE-III` · robotic · delayed · 🟡 likely
@@ -350,10 +351,10 @@ _Generated from `artemis-manifest.yaml` (v14, as of 2026-12-24). Do not edit by 
 - **Sources:** [NASA](https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/), [SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-awards-initial-moon-base-rover-and-lander-contracts/), [NASA](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/)
 
 ### Lunar Infrastructure Demo 1 (HALO-derived)  
-`LID-1` · robotic · planned · 🟡 likely
+`LID-1` · robotic · scheduled · ✅ confirmed
 
-- **Target:** Phase 1 (now–2029); dates not stated
-- **Provider:** Northrop Grumman
+- **Target:** Delivery to the lunar South Pole region by 2029 (NASA, 2026-12-21)
+- **Provider:** Northrop Grumman (payload); Voyager Lunar Systems (CLPS delivery, ~$160M task order incl. two options)
 - **Destination:** Lunar south pole surface
 - **Objectives:**
   - Reuse Gateway HALO technology for surface power, thermal control, autonomy, comms and hosted payloads
@@ -361,7 +362,8 @@ _Generated from `artemis-manifest.yaml` (v14, as of 2026-12-24). Do not edit by 
 - **Toward the base:** First base "utility" node: power, thermal, comms.
 - **Contract hooks:**
   - Land a utility module that must stay powered and above minimum temperature through a lunar night.
-- **Sources:** [Spaceflight Now](https://spaceflightnow.com/2026/08/06/nasa-northrop-grumman-repurpose-gateway-elements-for-moon-base-demo-missions/)
+- **Notes:** NASA (2026-12-21, RELEASE26-107) awarded Voyager Lunar Systems its fifth CLPS task order to integrate, test and deliver LID-1. It is the first of three Northrop Grumman infrastructure demos. It tests survive-the-night systems; later demos cover avionics, power and groundwork for shared surface power. No lander or launch date has been named beyond "by 2029".
+- **Sources:** [Spaceflight Now](https://spaceflightnow.com/2026/08/06/nasa-northrop-grumman-repurpose-gateway-elements-for-moon-base-demo-missions/), [NASA](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/)
 
 ### Blue Ghost Mission 3  
 `BLUE-GHOST-M3` · robotic · planned · 🟡 likely
@@ -701,6 +703,7 @@ NASA buys delivery as a service: a commercial provider carries NASA payloads to 
 - `ageei-2026-12-imm26`: [Spazio: IMM26, conclusa la Ministeriale ESA](https://ageei.eu/spazio-imm26-conclusa-la-ministeriale-esa-urso-ridurre-la-dipendenza-aumentare-lautonomia-in-orbita) (AGEEI, 2026-12-15)
 - `nasa-2026-12-12-kick-stage`: [NASA, Northrop Grumman Work Toward Extra Kick for Artemis](https://nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis) (NASA, 2026-12-12)
 - `payload-2026-12-13-kick-stage`: [NASA Eyes Northrop Kick Stage for Artemis Moon Landings](https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/) (Payload, 2026-12-13)
+- `nasa-2026-12-21-moonbase-awards`: [NASA Awards Contracts to Expand Moon Base Development (RELEASE26-107)](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/) (NASA, 2026-12-21)
 - `spo-2026-12-18-auth-cleared`: [Senate Clears NASA Authorization, Now to the President](https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/) (SpacePolicyOnline, 2026-12-18)
 - `spo-2026-12-08-auth-text`: [House and Senate Committees Release New NASA Authorization Bill](https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/) (SpacePolicyOnline, 2026-12-08)
 - `satnews-2026-12-21-auth`: [Congress Passes NASA Authorization Act of 2026, Extending ISS Authority to 2032](https://satnews.com/2026/12/21/congress-passes-nasa-authorization-act-of-2026-extending-iss-authority-to-2032/) (SatNews, 2026-12-21)

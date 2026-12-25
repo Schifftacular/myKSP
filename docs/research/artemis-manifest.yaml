@@ -17,8 +17,8 @@
 #   * Bump `manifest_version` and add a line to changelog.md on every edit.
 #   * Run: python3 tools/validate_manifest.py
 #
-manifest_version: 14
-as_of: "2026-12-24"
+manifest_version: 15
+as_of: "2026-12-25"
 career_goal: >-
   Permanent crewed lunar base at the lunar south pole, mirroring NASA's
   three-phase Moon Base program (Phase 1 now–2029, Phase 2 2029–2032,
@@ -127,6 +127,14 @@ program_context:
       ("island chains"), not one dense site.
     confidence: confirmed
     sources: [nasa-2026-12-15-architecture]
+  - key: surface_mating_systems
+    fact: >-
+      NASA (2026-12-21) gave Astrolab, Max Space and Vast about $13.5M combined to develop
+      concepts and engineering analysis for surface mating systems. These are connectors that
+      join future habitat and logistics elements in Phase 3 (2030s). Ground tests and demos are
+      due by 2027-09-30. In game, docking and berthing modules on the surface is a Phase 3 skill.
+    confidence: confirmed
+    sources: [nasa-2026-12-21-moonbase-awards]
   - key: minicast_power
     fact: >-
       miniCAST (Mini-Communications and Solar Tower): NASA buys commercial components,
@@ -514,7 +522,7 @@ missions:
     game_hooks:
       - Land a lander that deploys a small rover; rover drive-distance objective.
     site: SP-NOBILE-CRATER
-    sources: [nasa-2026-05-26, nasa-moonbase-phases, nasa-2026-10-20-rovers, wiki-griffin-1, spo-2026-11-09]
+    sources: [nasa-2026-05-26, nasa-moonbase-phases, nasa-2026-10-20-rovers, wiki-griffin-1, spo-2026-11-09, nasa-2026-12-21-moonbase-awards]
     notes: Environmental testing at JPL finished 2026-10-13. NASA's García-Galán (2026-11-07) said Griffin "will not launch until January at the earliest" (lunar launch windows, engine testing). No Moon Base mission launches in 2026.
 
   - id: MOON-BASE-III
@@ -715,10 +723,10 @@ missions:
     category: robotic
     phase: moon_base_phase_1
     agency: NASA
-    provider: Northrop Grumman
-    status: planned
-    confidence: likely
-    target: "Phase 1 (now–2029); dates not stated"
+    provider: Northrop Grumman (payload); Voyager Lunar Systems (CLPS delivery, ~$160M task order incl. two options)
+    status: scheduled
+    confidence: confirmed
+    target: "Delivery to the lunar South Pole region by 2029 (NASA, 2026-12-21)"
     window: {start: 2028-Q1, end: 2029-Q4}
     destination: Lunar south pole surface
     objectives:
@@ -727,7 +735,12 @@ missions:
     base_contribution: "First base \"utility\" node: power, thermal, comms."
     game_hooks:
       - Land a utility module that must stay powered and above minimum temperature through a lunar night.
-    sources: [sfn-2026-08-06]
+    sources: [sfn-2026-08-06, nasa-2026-12-21-moonbase-awards]
+    notes: >-
+      NASA (2026-12-21, RELEASE26-107) awarded Voyager Lunar Systems its fifth CLPS task order
+      to integrate, test and deliver LID-1. It is the first of three Northrop Grumman infrastructure
+      demos. It tests survive-the-night systems; later demos cover avionics, power and groundwork for
+      shared surface power. No lander or launch date has been named beyond "by 2029".
 
   - id: LID-2
     name: Lunar Infrastructure Demo 2 (HALO-derived)
@@ -1020,6 +1033,7 @@ sources:
   ageei-2026-12-imm26: {title: "Spazio: IMM26, conclusa la Ministeriale ESA", url: "https://ageei.eu/spazio-imm26-conclusa-la-ministeriale-esa-urso-ridurre-la-dipendenza-aumentare-lautonomia-in-orbita", publisher: AGEEI, date: 2026-12-15}
   nasa-2026-12-12-kick-stage: {title: "NASA, Northrop Grumman Work Toward Extra Kick for Artemis", url: "https://nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis", publisher: NASA, date: 2026-12-12}
   payload-2026-12-13-kick-stage: {title: "NASA Eyes Northrop Kick Stage for Artemis Moon Landings", url: "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/", publisher: Payload, date: 2026-12-13}
+  nasa-2026-12-21-moonbase-awards: {title: "NASA Awards Contracts to Expand Moon Base Development (RELEASE26-107)", url: "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/", publisher: NASA, date: 2026-12-21}
   spo-2026-12-18-auth-cleared: {title: "Senate Clears NASA Authorization, Now to the President", url: "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/", publisher: SpacePolicyOnline, date: 2026-12-18}
   spo-2026-12-08-auth-text: {title: "House and Senate Committees Release New NASA Authorization Bill", url: "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/", publisher: SpacePolicyOnline, date: 2026-12-08}
   satnews-2026-12-21-auth: {title: "Congress Passes NASA Authorization Act of 2026, Extending ISS Authority to 2032", url: "https://satnews.com/2026/12/21/congress-passes-nasa-authorization-act-of-2026-extending-iss-authority-to-2032/", publisher: SatNews, date: 2026-12-21}
