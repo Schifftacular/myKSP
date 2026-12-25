@@ -1,5 +1,14 @@
 # Manifest changelog
 
+## v15 — 2026-12-25 (daily check)
+
+Source: NASA release "NASA Awards Contracts to Expand Moon Base Development" (RELEASE26-107, 2026-12-21).
+
+- `LID-1`: Voyager Lunar Systems won a CLPS task order (about $160M with options) to deliver Northrop Grumman's LID-1 to the South Pole by 2029. Status planned → scheduled, confidence likely → confirmed. The window is unchanged (2028–2029).
+- New world-state key `surface_mating_systems`: Astrolab, Max Space and Vast share about $13.5M to design connectors for Phase 3 habitat and logistics modules. Ground demos are due by 2027-09-30.
+- `MOON-BASE-II`: added the release as a source. It confirms Griffin-1 targets early 2027.
+- The NASA Authorization Act is still waiting for signature; there is no report that it has been signed yet.
+
 ## v14 — 2026-12-24 (daily check)
 
 Sources: SpacePolicyOnline "Senate Clears NASA Authorization, Now to the President" (2026-12-18) and its 2026-12-08 bill-text article; SatNews (2026-12-21).
